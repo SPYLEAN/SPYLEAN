@@ -1,24 +1,18 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./spylean-identity-v8-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./spylean-identity-v8-light.svg">
-  <img alt="SPYLEAN identity console" src="./spylean-identity-v8-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./spylean-identity-v9-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./spylean-identity-v9-light.svg">
+  <img alt="Tanvir Aditya Bayi / SPYLEAN, product engineer and creative technologist, open to internships" src="./spylean-identity-v9-dark.svg" width="100%">
 </picture>
 
 <p align="center">
-  <a href="https://spylean.vercel.app/">Portfolio</a>
-  <a href="https://github.com/SPYLEAN/HALT-CyberForge-Final">HALT</a> ·
-  <a href="https://forge-ai-two-orpin.vercel.app">FORGE AI</a> ·
-  <a href="https://cforge-studio.vercel.app/">CFORGE</a> ·
-  <a href="https://circuitclub.in/">Circuit Club</a> ·
-  <a href="https://www.linkedin.com/in/tanvir-aditya-bayi-7a6177304/">LinkedIn</a> ·
-  <a href="mailto:bayitanviraditya@gmail.com">Email</a>
+  <a href="https://spylean.vercel.app/">Portfolio</a> · <a href="https://spyll-sooty.vercel.app/">spyll.</a> · <a href="https://github.com/SPYLEAN/HALT-CyberForge-Final">HALT</a> · <a href="https://forge-ai-two-orpin.vercel.app/">FORGE AI</a> · <a href="https://domino-sky-neon.vercel.app/">DOMINO SKY</a> · <a href="https://www.linkedin.com/in/tanvir-aditya-bayi-7a6177304/">LinkedIn</a> · <a href="mailto:bayitanviraditya@gmail.com">Email</a>
 </p>
 
 ## About
 
-I’m **Tanvir Aditya Bayi** — a B.Tech Computer Science student, product engineer and creative technologist from Bengaluru. I build evidence-backed cybersecurity systems, adaptive AI products, optimisation engines, games and real-world experiences.
+I'm **Tanvir Aditya Bayi (SPYLEAN)**, a B.Tech CSE student in Bengaluru, building full-stack products, applied AI and data systems, cybersecurity tools and interactive experiences. I founded CFORGE and co-founded Circuit Club. I care about usable interfaces, evidence-backed decisions and engineering people can inspect.
 
-My current flagship is **HALT**, a CyberForge 2026 finalist project for proof-carrying cyber investigation. I also build through **CFORGE**, co-founded **Circuit Club**, and keep translating ambitious ideas into systems people can inspect, use and trust.
+**Open to internships and serious collaborations** in software engineering, full-stack development, applied AI, cybersecurity and product engineering.
 
 ## Engineering toolchain
 
@@ -31,92 +25,90 @@ My current flagship is **HALT**, a CyberForge 2026 finalist project for proof-ca
 ## Live engineering proof
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./spylean-live-v3-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./spylean-live-v3-light.svg">
-  <img alt="SPYLEAN live GitHub engineering statistics" src="./spylean-live-v3-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./spylean-signal-v3-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./spylean-signal-v3-light.svg">
+  <img alt="Automatically generated public GitHub statistics and activity" src="./spylean-signal-v3-dark.svg" width="100%">
 </picture>
 
-<sub>Updated automatically by GitHub Actions. Activity is shown as engineering proof, not as a vanity score.</sub>
+<sub>Public GitHub data, refreshed by <a href="https://github.com/SPYLEAN/SPYLEAN/actions/workflows/refresh-profile.yml">GitHub Actions</a>. Counts are not self-reported.</sub>
 
 ## Current operating map
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./spylean-operations-v8-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./spylean-operations-v8-light.svg">
-  <img alt="SPYLEAN current projects and capability matrix" src="./spylean-operations-v8-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./spylean-operations-v9-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./spylean-operations-v9-light.svg">
+  <img alt="Four selected systems: spyll., HALT, FORGE AI and DOMINO SKY; engineering capability map" src="./spylean-operations-v9-dark.svg" width="100%">
 </picture>
-
-## Project index
-
-<p align="center">
-  <a href="https://github.com/SPYLEAN/HALT-CyberForge-Final"><img src="https://img.shields.io/badge/01-HALT-0969da?style=flat-square" alt="HALT"></a>
-  <a href="https://forge-ai-two-orpin.vercel.app"><img src="https://img.shields.io/badge/02-FORGE_AI-0969da?style=flat-square" alt="FORGE AI"></a>
-  <a href="https://github.com/SPYLEAN/routeweigh"><img src="https://img.shields.io/badge/03-RouteWeigh-0969da?style=flat-square" alt="RouteWeigh"></a>
-  <a href="https://rankrascal.lol/"><img src="https://img.shields.io/badge/04-Rascal_Realms-0969da?style=flat-square" alt="Rascal Realms"></a>
-</p>
-<p align="center">
-  <a href="https://github.com/SPYLEAN/Varuna-maritime"><img src="https://img.shields.io/badge/05-VARUNA-238636?style=flat-square" alt="VARUNA"></a>
-  <a href="https://github.com/SPYLEAN/KYNTRA"><img src="https://img.shields.io/badge/06-KYNTRA-238636?style=flat-square" alt="KYNTRA"></a>
-  <a href="https://github.com/SPYLEAN/datathon-2026"><img src="https://img.shields.io/badge/07-KANNU-238636?style=flat-square" alt="KANNU"></a>
-  <a href="https://github.com/SPYLEAN/Crowd-flow-optimizer"><img src="https://img.shields.io/badge/08-VenuePulse_AI-238636?style=flat-square" alt="VenuePulse AI"></a>
-</p>
-<p align="center">
-  <a href="https://circuitclub.in/"><img src="https://img.shields.io/badge/09-Circuit_Club-6e7781?style=flat-square" alt="Circuit Club"></a>
-  <a href="https://dinescope.vercel.app/"><img src="https://img.shields.io/badge/10-DineScope-6e7781?style=flat-square" alt="DineScope"></a>
-  <a href="https://letme-in.vercel.app/"><img src="https://img.shields.io/badge/11-LETMEIN-6e7781?style=flat-square" alt="LETMEIN"></a>
-  <a href="https://vertex-cozyan-site.vercel.app/"><img src="https://img.shields.io/badge/12-Vertex_×_Cozyan-6e7781?style=flat-square" alt="Vertex × Cozyan"></a>
-</p>
 
 ## Flagship engineering
 
-### [HALT — Proof-Carrying Kill Chain Intelligence](https://github.com/SPYLEAN/HALT-CyberForge-Final)
+### 01 / [spyll.](https://github.com/SPYLEAN/spyll) · [Live product](https://spyll-sooty.vercel.app/)
 
-An evidence-backed cyber investigation platform for streaming log ingestion, provenance-aware correlation and reproducible case building. HALT separates observed facts from inference, attaches proof receipts to claims, and withholds conclusions when evidence is unreliable.
+An offline-capable academic preparation workspace for JAIN B.Tech CSE, Batch 2024, Semester 5. Replaces scattered study resources with structured lessons, mock exams, mistake loops, spaced recall, syllabus-grounded LENS assistance and a Focus Room with timer, nine lo-fi tracks, rain/wind mixer and display modes.
 
-<code>Next.js</code> <code>TypeScript</code> <code>FastAPI</code> <code>DuckDB</code> <code>Parquet</code> <code>Three.js</code> <code>Playwright</code>
+**Proof:** 4 subjects, 20 modules, 166 topics, 824 practice questions (including 186 MCQs) and 509 flashcards in the documented pack. V2 Focus Room update deployed; browser, Lighthouse and security gates passed. External video playback is advisory, not certified. Cloud provisioning remains deferred.
 
-### [FORGE AI — Adaptive Coding Partner](https://forge-ai-two-orpin.vercel.app) · [Source](https://github.com/SPYLEAN/forge-ai)
+`React` `TypeScript` `Vite` `IndexedDB` `Service Worker` `Playwright`
 
-A guarded coding partner built around **Imprint → Assign → Orchestrate → Verify → Learn**. Architect, Builder, Critic and Witness perspectives turn a request into inspected work while learning from feedback.
+[Product tour](https://github.com/SPYLEAN/spyll/blob/master/docs/PRODUCT_TOUR.md) · [Architecture](https://github.com/SPYLEAN/spyll/blob/master/docs/ENGINEERING_DEEP_DIVE.md) · [Screenshots](https://github.com/SPYLEAN/spyll/tree/master/docs/showcase) · [CI](https://github.com/SPYLEAN/spyll/actions/runs/49699336002)
 
-<code>Next.js</code> <code>TypeScript</code> <code>Supabase</code> <code>Cloudflare Workers AI</code> <code>RLS</code>
+### 02 / [HALT](https://github.com/SPYLEAN/HALT-CyberForge-Final) · CyberForge 2026 finalist
 
-### [RouteWeigh](https://github.com/SPYLEAN/routeweigh)
+Proof-carrying cyber investigation: transforms supported security logs into traceable candidate incidents with deterministic correlation, SourceTrace and SHA-256 proof receipts. Distinguishes observation from inference and withholds unsupported conclusions.
 
-A multi-objective itinerary optimiser that balances cost, time and carbon constraints instead of returning a single opaque route.
+**Proof:** documented FireX benchmark and reproducible investigation pipeline. Official detection accuracy is unmeasured; candidate incidents require analyst review. No automatic containment.
 
-<code>React</code> <code>FastAPI</code> <code>OR-Tools</code> <code>SQLite/PostgreSQL</code>
+`Next.js` `TypeScript` `FastAPI` `DuckDB` `Parquet` `Three.js` `Pytest`
 
-### [Rascal Realms: Crownfall](https://rankrascal.lol/) · [Source](https://github.com/SPYLEAN/Rank-Rascal)
+[Architecture and evidence](https://github.com/SPYLEAN/HALT-CyberForge-Final) · [Benchmark report](https://github.com/SPYLEAN/HALT-CyberForge-Final/blob/main/docs/FIREX_BENCHMARK_REPORT.md)
 
-A Roblox co-op action-mystery RPG in development, built around investigation, world systems and shared progression.
+### 03 / [FORGE AI](https://github.com/SPYLEAN/forge-ai) · [Live product](https://forge-ai-two-orpin.vercel.app/)
 
-<code>Roblox Studio</code> <code>Luau</code> <code>Game Systems</code> <code>World Design</code>
+Adaptive coding partner built around **Imprint → Assign → Orchestrate → Verify → Learn**. Architect, Builder, Critic and Witness perspectives organise work and feedback. Public Compact Swarm is a one-model simulation with quota and validation guards; Full Swarm is local-only and opt-in. A pre-written interactive demo is clearly labelled.
 
-## Applied intelligence systems
+`Next.js` `TypeScript` `Supabase` `Cloudflare Workers AI` `RLS`
 
-- **[VARUNA](https://github.com/SPYLEAN/Varuna-maritime)** — maritime anomaly intelligence with explainable geospatial risk.
-- **[KYNTRA](https://github.com/SPYLEAN/KYNTRA)** — predictive racecraft, telemetry and energy decision intelligence.
-- **[KANNU](https://github.com/SPYLEAN/datathon-2026)** — explainable crime intelligence and case operations.
-- **[VenuePulse AI](https://github.com/SPYLEAN/Crowd-flow-optimizer)** — crowd-flow prediction and operator-guided incident response.
-- **[Sentinel Memory](https://github.com/SPYLEAN/Sentinel-memory)** — operational memory and recommendations for complex venues.
+[Modes, architecture and safeguards](https://github.com/SPYLEAN/forge-ai)
 
-## Products in the world
+### 04 / [DOMINO SKY: CONTROL](https://github.com/SPYLEAN/domino-sky-control) · [Live simulator](https://domino-sky-neon.vercel.app/)
 
-- **[Circuit Club](https://circuitclub.in/)** — a Bengaluru culture-and-experience platform co-founded with two collaborators.
-- **[DineScope](https://dinescope.vercel.app/)** — restaurant discovery with aspect-level review sentiment.
-- **[LETMEIN](https://letme-in.vercel.app/)** — a deployed product and booking experience.
-- **[Vertex × Cozyan](https://vertex-cozyan-site.vercel.app/)** — a shipped gaming-lounge and café platform.
+Airline-disruption simulator that traces airport closures through aircraft rotations, passenger connections and crew constraints. A deterministic recovery search compares feasible dispatcher actions; the event ledger explains the causal chain. A single-day dataset model, not a live flight network.
+
+`TypeScript` `Deterministic simulation` `Recovery optimisation` `Event ledger`
+
+[Engine and product tour](https://github.com/SPYLEAN/domino-sky-control)
+
+## Project index
+
+| Project | Focus / stage | Explore |
+| --- | --- | --- |
+| spyll. | Academic workspace · deployed | [Source](https://github.com/SPYLEAN/spyll) · [Live](https://spyll-sooty.vercel.app/) |
+| HALT | Evidence-backed cyber investigation · finalist project | [Source](https://github.com/SPYLEAN/HALT-CyberForge-Final) |
+| FORGE AI | Guarded adaptive coding partner · deployed demo | [Source](https://github.com/SPYLEAN/forge-ai) · [Live](https://forge-ai-two-orpin.vercel.app/) |
+| DOMINO SKY | Deterministic aviation simulation · deployed | [Source](https://github.com/SPYLEAN/domino-sky-control) · [Live](https://domino-sky-neon.vercel.app/) |
+| RouteWeigh | Constraint-aware itinerary optimisation · backend foundation | [Source](https://github.com/SPYLEAN/routeweigh) · [Architecture](https://github.com/SPYLEAN/routeweigh/blob/feature/backend-v2-foundation/RouteWeigh_FORGE_Starter_v3/adaptive-trip/README.md) |
+| Rascal Realms: Crownfall | Roblox co-op action-mystery RPG · pre-production | [Source](https://github.com/SPYLEAN/Rank-Rascal) · [Pre-launch site](https://rankrascal.lol/) |
+| VARUNA / SamudraNetra | SAR oil-spill investigation and ocean transport modelling · candidate; synthetic AIS only | [Source](https://github.com/SPYLEAN/Varuna-maritime) |
+| KYNTRA | Motorsport telemetry and simulated energy decisions | [Source](https://github.com/SPYLEAN/KYNTRA) |
+| KANNU | Crime intelligence and case management · synthetic demo data | [Source](https://github.com/SPYLEAN/datathon-2026) |
+| VenuePulse AI | Crowd-flow simulation and human-approved strategy proposals · simulated data | [Source](https://github.com/SPYLEAN/Crowd-flow-optimizer) |
+| Sentinel Memory | Memory-informed venue operations · demo / prototype | [Source](https://github.com/SPYLEAN/Sentinel-memory) |
+| Startup Idea Validator | Full-stack academic project · Node/Express/SQLite | [Course repository](https://github.com/SPYLEAN/WT-PROJECT-24BTRCT135) · [Related repository](https://github.com/SPYLEAN/setup-validator) |
+
+RouteWeigh uses React, FastAPI, OR-Tools CP-SAT and SQLAlchemy; its independent validator checks feasible itineraries and its provider interfaces distinguish demo data from live data. Rascal Realms has a deployed pre-launch site; its Roblox gameplay build is still planned. The legacy Discord bot is paused. [KiwiQ](https://github.com/SPYLEAN/kiwiq) is a fork, not an original flagship.
+
+## Products and organisations
+
+- [CFORGE](https://cforge-studio.vercel.app/) · creative technology studio, founder.
+- [Circuit Club](https://circuitclub.in/) · culture and experiences, co-founder.
+- [DineScope](https://dinescope.vercel.app/) · restaurant discovery and review intelligence.
+- [LETMEIN](https://letme-in.vercel.app/) · booking/product experience.
+- [Vertex × Cozyan](https://vertex-cozyan-site.vercel.app/) · gaming-lounge and café platform.
+
+These are portfolio links; availability and individual product capabilities can change.
 
 ## Open channel
 
-I’m open to internships and collaborative work across **software engineering, cybersecurity, full-stack products, AI/ML and product engineering**.
+[Portfolio](https://spylean.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/tanvir-aditya-bayi-7a6177304/) · [YouTube](https://www.youtube.com/@SPYLEAN) · [Email](mailto:bayitanviraditya@gmail.com)
 
-<p align="center">
-  <a href="mailto:bayitanviraditya@gmail.com"><strong>Start a conversation</strong></a>
-  ·
-  <a href="https://www.linkedin.com/in/tanvir-aditya-bayi-7a6177304/">LinkedIn</a>
-  ·
-  <a href="https://spylean.vercel.app/">Portfolio</a>
-</p>
-
+<sub>Built to be explored. Evidence before claims.</sub>
